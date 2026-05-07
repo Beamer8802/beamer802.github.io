@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBites - Food Delivery</title>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/general.css">
+    <script src="main.js" defer></script>
+    
+</head>
+<body>
+    <nav>
+        <h2>CampusBites</h2>
+        <div class="hover">
+            <a href="#Home">Home</a>
+            <a href="#Menu">Menu</a>
+            <a href="#Order">Order</a>
+        </div>
+    </nav>
+
+    <section class="hero"> 
+        <div>
+        <img src="thumbnails/Untitled.png" > </div>
+        <div class="hero-word">
+        <h1>Delicious Food, Delivered Fast 🍔</h1>
+        <p>Order from your hostel in minutes</p> </div>
+    </section>
+
+    <section id="Menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="grid">
+            <div class="food">
+                <img src="thumbnails/OIP (1).webp" alt="Jollof Rice">
+                <h3>Jollof Rice</h3>
+                <p>₦1500</p>
+                <button onclick="addToCart('Jollof Rice', 1500)">Add to Cart</button>
+            </div>
+            <div class="food">
+                <img src="thumbnails/OIP.webp" alt="Fried Rice">
+                <h3>Fried Rice</h3>
+                <p>₦2000</p>
+                <button onclick="addToCart('Fried Rice', 2000)">Add to Cart</button>
+            </div>
+            <div class="food">
+                <img src="thumbnails/OIP (2).webp" alt="Noodles and Egg">
+                <h3>Noodles and Egg</h3>
+                <p>₦1400</p>
+                <button onclick="addToCart('Noodles and Egg', 1400)">Add to Cart</button>
+            </div>
+
+            <div class="food">
+                <img src="thumbnails/OIP (3).webp" alt="Fufu and egusi">
+                <h3>Fufu and egusi</h3>
+                <p>₦1600</p>
+                <button onclick="addToCart('Fufu and egusi', 1600)">Add to Cart</button>
+            </div>
+
+            <div class="food">
+                <img src="thumbnails/OIP (4).webp" alt="Eggroll">
+                <h3>Eggroll</h3>
+                <p>₦800</p>
+                <button onclick="addToCart('Eggroll', 800)">Add to Cart</button>
+            </div>
+
+            <div class="food">
+                <img src="thumbnails/OIP (5).webp" alt="Yam and Egg">
+                <h3>Yam and Egg</h3>
+                <p>₦1300</p>
+                <button onclick="addToCart('Yam and Egg', 1300)">Add to Cart</button>
+            </div>
+
+            <div class="food">
+                <img src="thumbnails/R.jpg" alt="Sharwama">
+                <h3>Sharwama</h3>
+                <p>₦1000</p>
+                <button onclick="addToCart('Sharwama', 1000)">Add to Cart</button>
+            </div>
+            <!-- Add other food items  -->
+        </div>
+    </section>
+
+    <section class="cart">
+        <h2>Your Cart 🛒</h2>
+        <ul id="cartList"></ul>
+        <p class="total">Total: ₦0</p>
+        
+    </section>
+
+    <section id="Order" class="order">
+        <h2>Checkout</h2>
+        <form id="checkoutForm">
+            <input type="text" id="name" placeholder="Full name" required>
+            <label for="hostel">Hostel</label>
+            <select id="hostel" name="hostel" required>
+                <option value="">Select Hostel</option>
+                <option value="male">Male Hostel</option>
+                <option value="female">Female Hostel</option>
+            </select>
+            <input type="text" placeholder="Room No" id="room" required>
+            <input type="tel" placeholder="Phone Number" id="phone" required>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+    
+
+
+    <footer>
+        <p>&copy; 2026 CampusBites</p>
+        <p>M O F E</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

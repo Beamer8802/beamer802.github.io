@@ -1,0 +1,87 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    color: white;
+    background: orangered;
+}
+.hover a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none; 
+}
+.hero{
+    display: flex;
+    gap: 290px;
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to right, #008631, #00ab41);
+    color: white;
+
+}
+.hero img{
+    width: 100px;
+    border-radius: 40px;
+}
+.hero-word{
+    text-align: center;
+   
+    
+}
+.menu{
+    padding: 30px;
+
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+    gap: 20px;
+}
+.food{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+.food img{
+    width: 100%;
+    border-radius: 10px;
+}
+button{
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #ff6600;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    background: #e65c00;
+
+}
+.cart{
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+.order{
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+input{
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background:black;
+    color: white;
+}
